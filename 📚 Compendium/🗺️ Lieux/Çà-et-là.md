@@ -55,3 +55,58 @@ Les pixies révèlent que :
 Après la défaite de Mère-grand Belladone :
 - Grand-père Arbre se couvre de jeunes bourgeons verts.
 - Les pixies considèrent cela comme le signe de sa guérison.
+
+## Campestri Fritti
+
+### Description
+Les PJ découvrent un campement en forêt :
+
+- Un chaudron d'eau bout au-dessus d'un feu.
+- Une poêle remplie de beurre fondu repose à proximité.
+- Un campestri s'enduit joyeusement le chapeau de beurre fondu tout en chantant.
+
+### Le Campestri
+
+Le campestri explique que :
+
+- Son ami **Kro'ah** lui a demandé de s'enduire de beurre.
+- Kro'ah lui a promis un bain chaud avant le dîner.
+- Il attend son retour avec impatience.
+
+**Persuasion DD 15** pour convaincre le campestri de quitter les lieux.
+
+### Arrivée de Kro'ah
+
+Au bout de **1d4 + 2 minutes**, arrive :
+
+**Kro'ah**
+- Gobelin chaotique neutre.
+- Porte une brassée de bois.
+- Possède un paquetage d'explorateur.
+
+### Réaction de Kro'ah
+
+- Kro'ah cuisine en réalité le campestri.
+- Il adore manger les campestris mais n'est pas suicidaire.
+- Face à des aventuriers armés, il évite le combat.
+
+### Informations obtenues
+
+Si les PJ le laissent repartir ou discutent avec lui :
+
+#### Marché de Longuesouche
+- On y trouve toutes sortes de friandises.
+- Kro'ah offre un bonbon à chaque personnage.
+- Le marché est dirigé par un gobelin à tête de pomme d'amour.
+
+#### Mère-grand Belladone
+- Elle fait travailler des enfants dans son magasin de jouets.
+- Une énorme clé dépasse de son dos, comme celle d'un jouet à remonter.
+- Des épouvantails dans son jardin crient très fort si des intrus s'approchent
+
+
+### Récompenses
+
+- Bonbons de Longuesouche.
+- Informations sur Belladone.
+- Campestri reconnaissant si sauvé.
