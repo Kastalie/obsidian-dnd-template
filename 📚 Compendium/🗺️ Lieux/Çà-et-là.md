@@ -110,3 +110,70 @@ Si les PJ le laissent repartir ou discutent avec lui :
 - Bonbons de Longuesouche.
 - Informations sur Belladone.
 - Campestri reconnaissant si sauvé.
+
+
+## Dryade Désespérée
+
+### Description
+Une dryade accompagnée de sept arbustes éveillés émerge du sous-bois et encercle les PJ.
+
+**Détection :**
+- Perception passive ≥ 13 : les PJ repèrent l'embuscade.
+- Sinon : les PJ sont surpris.
+
+### Combefeuillue
+
+**Combefeuillue** est une dryade dont l'arbre lié a été abattu par Mère-grand Belladone afin de fabriquer des jouets en bois.
+
+Persuadée que les aventuriers travaillent pour la guenaude et recherchent Will de Féerie ainsi que les Fugueurs, elle ordonne l'attaque :
+
+> « Montrez à ces infâmes ce que veut dire le mot vengeance ! »
+
+### Résolution diplomatique
+
+Un personnage peut utiliser une action pour effectuer un :
+
+- **Persuasion DD 13**
+
+En cas de réussite :
+- Les hostilités sont suspendues pendant un round.
+- Les PJ peuvent expliquer leurs véritables intentions.
+
+Combefeuillue met fin au combat si :
+- Les PJ présentent un argument convaincant.
+- Quatre arbustes éveillés ou plus sont détruits.
+
+### Personnalité
+
+- Amère et consumée par son chagrin.
+- Refuse de présenter des excuses même lorsqu'elle reconnaît son erreur.
+- Respecte cependant la règle de l'hospitalité féérique.
+
+Si les PJ lui rappellent cette règle :
+- Son attitude devient plus courtoise.
+- Elle accepte plus facilement de discuter.
+
+### Informations obtenues
+
+Si la rencontre se termine pacifiquement :
+
+- Mère-grand Belladone est responsable de la destruction de nombreux arbres féériques.
+- Le retour de **Zybilna** pourrait sauver d'autres dryades du même destin.
+- Combefeuillue exhorte les PJ à restaurer son autorité.
+
+### Récompense
+
+**3 graines de sycomore**
+
+Une créature qui consomme une graine bénéficie pendant 1 heure des effets du sort :
+
+> *Passage sans trace*
+
+### Développement
+
+Combefeuillue est condamnée à dépérir lentement tant que son arbre demeure détruit.
+
+Cette rencontre illustre :
+- Les dégâts causés par Belladone sur le royaume de Féerie.
+- Les conséquences personnelles de sa tyrannie.
+- L'importance du retour de Zybilna pour restaurer l'équilibre de Prismeer.
